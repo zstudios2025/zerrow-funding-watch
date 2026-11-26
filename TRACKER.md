@@ -1,0 +1,75 @@
+# Zerrow funding watch
+
+As of 2026-11-26. Maintained by a twice-monthly scan (1st and 15th, 8am Edmonton). Ken owns "Act now"; the scan owns the tables and the change log.
+
+## Zerrow facts (fit is judged against these)
+
+- HQ Edmonton, Alberta. Fiscal year ends March 31.
+- No equity investors. Revenue well under $1M.
+- MemberRun development began March 2026 (git history from 2026-03-27), so it sits in fiscal 2027 (Apr 2026 to Mar 2027).
+- Ken is paid salary and dividends. Zerrow has filed SR&ED before, never for MemberRun.
+- AI runs on per-use foreign services (Gemini, Claude). Hosted on Google Cloud behind Cloudflare. Member Answering uses ElevenLabs; email Resend; database Supabase; payments Stripe.
+- Open question: confirm Zerrow is a Canadian-controlled private corporation (CCPC). The 35% refundable SR&ED rate depends on it.
+
+When a fact changes (revenue passes $1M, a funding round, a hire), recheck every row whose Fit is "No".
+
+## Act now (Ken)
+
+- [ ] By 2027-03-31: decide with the accountant how Ken is paid for the rest of the year. Only salary counts toward SR&ED; dividends earn nothing, and owner-salary limits apply.
+- [ ] Tell Zerrow's SR&ED preparer MemberRun goes on the fiscal 2027 claim. It files with the tax return due 2027-09-30; last possible date 2028-09-30. The Alberta Innovation Employment Grant goes on the same return (AT1 Schedule 29).
+- [ ] Start a monthly note of MemberRun's hardest problems: what was unknown, what was tried, what was learned. CRA wants records made at the time; git history, CHANGELOG and engine notes back it up.
+- [ ] Book a call with an NRC IRAP advisor in Edmonton before hiring or contracting anyone. IRAP pays only for costs after approval, and a cost it pays comes off the SR&ED claim.
+- [ ] Ask Amii (Edmonton) about its PrairiesCan-funded program placing applied AI help with 25 more Prairie companies.
+- [ ] Apply to the Google for Startups Cloud Program, Start tier (no investors needed).
+- [ ] Check whether any MemberRun work predates 2026-03-27 outside the repository. It would belong to fiscal 2026, last possible claim date 2027-09-30.
+
+## Government programs
+
+Status: Open, Rolling, Paused, Closed. Fit: Strong, Good, Later, No.
+
+| Program | What it pays | Fit | Status | Next date | Next step | Official page |
+| --- | --- | --- | --- | --- | --- | --- |
+| SR&ED tax credit (federal) | 35% refundable credit on qualifying R&D; cap raised to $6M of spending | Strong | Rolling | File by 2027-09-30 | Accountant: salary mix, fiscal 2027 claim | https://www.canada.ca/en/revenue-agency/services/scientific-research-experimental-development-tax-incentive-program.html (unconfirmed URL) |
+| Alberta Innovation Employment Grant | 8% on base R&D, 20% on growth above prior average | Strong | Rolling | Same return as SR&ED | Claim on AT1 Schedule 29 | https://www.alberta.ca/innovation-employment-grant |
+| NRC IRAP, incl. AI Assist | Part of R&D salaries or contractors; recent AI Assist pilots $53K to $75K | Good | Rolling | Any time | Call an Edmonton advisor before any hire | https://nrc.canada.ca/en/support-technology-innovation/nrc-irap-support-smes-innovating-artificial-intelligence |
+| Alberta Innovates Digital Traction | Up to $50K plus coaching; Alberta software, under 50 staff, under $1M ARR | Strong | Paused | Paused since 2026-05-29 | Apply the day it reopens | https://albertainnovates.ca/funding/ |
+| Amii programs | Sponsored AI programs ($3K and $10K value); applied AI help for Prairie SMEs | Good | Closed | Winter 2027 cohorts closed | Ask about the SME program and next cohort | https://www.amii.ca/courses/ml-exploration |
+| Regional AI Initiative (PrairiesCan) | Interest-free loan for 50% of costs; projects $250K to $5M | Later | Rolling | Open to 2028-12-31 | Revisit when a $250K project exists | https://www.canada.ca/en/prairies-economic-development/services/funding/regional-artificial-intelligence-initiative.html |
+| CanExport SMEs | Up to $50K, 50% of export marketing; now favours non-US markets | Later | Closed | Closed 2026-08-31 | Watch the next intake | https://www.tradecommissioner.gc.ca/en/our-solutions/funding-financing-international-business/canexport-smes.html |
+| AI Compute Access Fund | 50% to 80% of Canadian compute; projects $100K to $5M | No | Open | Health call closes 2026-12-17 | Watch for a software call | https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund |
+| BDC LIFT | Loans $25K to $2M for AI adoption; needs over $1M sales | No | Rolling | Any time | Recheck at $1M sales | https://www.bdc.ca/en/lift |
+
+## Company startup programs
+
+Credits, not cash, and only for services Zerrow already uses. Big tiers need equity investors. Usually one application per company: apply under the product that spends most with that provider.
+
+| Program | What it gives | Fit | Status | Next step | Official page |
+| --- | --- | --- | --- | --- | --- |
+| Google for Startups Cloud Program | Start tier credits with no investors; AI tier up to $350K needs seed to Series A. Partner models not covered | Good | Open | Apply to the Start tier for MemberRun | https://cloud.google.com/startup |
+| Claude for Startups | Reported: $1,000 API credit plus a year of Claude Team; up to $100K via partner VCs. Direct Claude API only | Good | Unconfirmed | Confirm bootstrapped eligibility and whether it closed 2026-10-30 | https://claude.com/programs/startups |
+| Cloudflare for Startups | Reported $10K tier for bootstrapped companies | Later | Unconfirmed | Worth it only on a paid Cloudflare plan | https://www.cloudflare.com/forstartups/ (unconfirmed URL) |
+| ElevenLabs (Member Answering) | No program confirmed | Later | Unconfirmed | Watch for one | |
+| AWS Activate Founders | $1,000, no investors needed | No | Open | Skip: nothing runs on AWS | https://aws.amazon.com/startups/credits |
+| Microsoft for Startups | $1K to $5K base, no investors needed | No | Open | Skip: nothing runs on Azure | |
+
+## What the scan watches
+
+Government: ISED news and the AI Compute Access Fund; NRC IRAP and AI Assist; PrairiesCan funding and news; Alberta Innovates funding; alberta.ca supports for technology businesses; Amii programs; Edmonton Unlimited; CanExport; BDC; CRA SR&ED news; the open.canada.ca grants search for software and AI recipients in Alberta.
+
+Companies: Google for Startups, Claude for Startups, Cloudflare, ElevenLabs, AWS, Microsoft, Stripe, Supabase, Resend, plus a search for new startup credit programs for SaaS or AI companies.
+
+Rules:
+
+1. Status and dates change only from the program's official page. A blog or aggregator can flag something; the row changes only once the official page confirms it.
+2. Propose only. Never apply, sign up, or contact anyone.
+3. A new row needs a plausible fit: Canadian or Alberta, software or AI, under 500 staff, or credits for a service Zerrow already pays for.
+4. Alert Ken only when a row changed or a date is within 21 days: one notification, most urgent first.
+5. Never tick or remove an "Act now" item; adding one is fine.
+
+## Change log
+
+Newest first.
+
+| Date | Program | Change |
+| --- | --- | --- |
+| 2026-11-26 | All | Tracker started from a manual review. Unconfirmed: Claude for Startups, Cloudflare, ElevenLabs, two official URLs marked "unconfirmed URL". |
