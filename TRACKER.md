@@ -20,6 +20,7 @@ When a fact changes (revenue passes $1M, a funding round, a hire), recheck every
 - [ ] Start a monthly note of MemberRun's hardest problems: what was unknown, what was tried, what was learned. CRA wants records made at the time; git history, CHANGELOG and engine notes back it up.
 - [ ] Book a call with an NRC IRAP advisor in Edmonton before hiring or contracting anyone. IRAP pays only for costs after approval, and a cost it pays comes off the SR&ED claim.
 - [ ] Ask Amii (Edmonton) about its PrairiesCan-funded program placing applied AI help with 25 more Prairie companies.
+- [ ] Read the Alberta Innovates Venture Development Grant guide (https://albertainnovates.ca/wp-content/uploads/2026/10/Venture_Development_Grant_Guide_Alberta_Innovates_Oct2026.pdf), decide Explore vs Bridge and Grow, and confirm what costs count. It needs a cap table, 3 years of statements and a forecast. Grant money paid on a cost reduces the SR&ED claim on that cost.
 - [ ] Apply to the Google for Startups Cloud Program, Start tier (no investors needed).
 - [ ] Check whether any MemberRun work predates 2026-03-27 outside the repository. It would belong to fiscal 2026, last possible claim date 2027-09-30.
 
@@ -32,7 +33,7 @@ Status: Open, Rolling, Paused, Closed. Fit: Strong, Good, Later, No.
 | SR&ED tax credit (federal) | 35% refundable credit on qualifying R&D; cap raised to $6M of spending | Strong | Rolling | File by 2027-09-30 | Accountant: salary mix, fiscal 2027 claim | https://www.canada.ca/en/revenue-agency/services/scientific-research-experimental-development-tax-incentive-program.html (unconfirmed URL) |
 | Alberta Innovation Employment Grant | 8% on base R&D, 20% on growth above prior average | Strong | Rolling | Same return as SR&ED | Claim on AT1 Schedule 29 | https://www.alberta.ca/innovation-employment-grant |
 | NRC IRAP, incl. AI Assist | Part of R&D salaries or contractors; recent AI Assist pilots $53K to $75K | Good | Rolling | Any time | Call an Edmonton advisor before any hire | https://nrc.canada.ca/en/support-technology-innovation/nrc-irap-support-smes-innovating-artificial-intelligence |
-| Alberta Innovates Digital Traction | Up to $50K plus coaching; Alberta software, under 50 staff, under $1M ARR | Strong | Paused | Paused since 2026-05-29 | Apply the day it reopens | https://albertainnovates.ca/funding/ |
+| Alberta Innovates Venture Development Grant (replaced Digital Traction and five other programs) | Up to $150K; company adds at least 25% in cash. Alberta for-profit, under 250 staff and $50M revenue, commercializing a differentiated technology. Not for working capital or general sales | Strong | Rolling | Continuous intake | Read Appendix B of the guide (are salaries eligible?), then apply via SmartSimple | https://albertainnovates.ca/funding/venture-development-grant/ |
 | Amii programs | Sponsored AI programs ($3K and $10K value); applied AI help for Prairie SMEs | Good | Closed | Winter 2027 cohorts closed | Ask about the SME program and next cohort | https://www.amii.ca/courses/ml-exploration |
 | Regional AI Initiative (PrairiesCan) | Interest-free loan for 50% of costs; projects $250K to $5M | Later | Rolling | Open to 2028-12-31 | Revisit when a $250K project exists | https://www.canada.ca/en/prairies-economic-development/services/funding/regional-artificial-intelligence-initiative.html |
 | CanExport SMEs | Up to $50K, 50% of export marketing; now favours non-US markets | Later | Closed | Closed 2026-08-31 | Watch the next intake | https://www.tradecommissioner.gc.ca/en/our-solutions/funding-financing-international-business/canexport-smes.html |
@@ -72,4 +73,5 @@ Newest first.
 
 | Date | Program | Change |
 | --- | --- | --- |
+| 2026-11-30 | Alberta Innovates | Digital Traction closed 2026-05-29, replaced by the Venture Development Grant (up to $150K, continuous intake). Confirmed on the official page. First scan's other findings were lost (no GitHub access); next scan redoes them. |
 | 2026-11-26 | All | Tracker started from a manual review. Unconfirmed: Claude for Startups, Cloudflare, ElevenLabs, two official URLs marked "unconfirmed URL". |
