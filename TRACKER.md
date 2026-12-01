@@ -73,6 +73,7 @@ Newest first.
 
 | Date | Program | Change |
 | --- | --- | --- |
+| 2026-12-01 | All | No changes. Re-checked official pages: all rows match. NRC IRAP (403) and Google for Startups (truncated) still unreadable, rows unchanged. No new programs found that pass the fit rule. |
 | 2026-12-01 | AI Compute Access Fund | Official page: Health call, statement of interest due 2026-12-17, full application 2027-01-04. Fit stays No (health only). |
 | 2026-12-01 | ElevenLabs | New row content: Grants Program confirmed on the official page, 33M characters for 12 months, rolling. Fit set to Good; SMB exclusion to check. |
 | 2026-12-01 | Claude for Startups | Now Closed: current cohort full, no next date. Benefits updated from the official page. |
