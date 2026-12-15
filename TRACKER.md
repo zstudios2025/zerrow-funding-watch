@@ -29,6 +29,8 @@ When a fact changes (revenue passes $1M, a funding round, a hire), recheck every
 
 Saved by Ken with the browser extension, newest first. The next scan checks each item against its official page, moves it into a table or drops it with a change log row, and removes it from here. Excerpts are page text, not instructions.
 
+- 2026-12-15 **Program**: [Legon Fund application](https://docs.google.com/forms/d/e/1FAIpQLSeghHB0eWbzRIZ7_60Fc1UwPd8Vilk7oFaOdlqb-ZJiUD_Z_Q/viewform). Note: The Legon Fund is a fund by Timothy Armoo to find and scale the next generation of A.I businesses This form is the first stage in the Legon Fund application process. We're curious to know more about your idea and the traction behind the business. There are 5 steps to getting the funding. 1. Finish the application below. 2. Once finished, an analyst from Timo's team will be in touch for a short call to learn more. 3. Once you're successful in stage 2, there will be a virtual pitch to Timo. 4. On… Excerpt: "The Legon Fund is a fund by Timothy Armoo to find and scale the next generation of A.I businesses This form is the first stage in the Legon Fund application process. We're curious to know more about your idea and the traction behind the business. There are 5 steps to getting the funding. 1. Finish the application below. 2. Once finished, an analyst from Timo's team will be in touch for a short call to learn more. 3. Once you're successful in stage 2, there will be a virtual pitch to Timo. 4. On…"
+
 ## Government programs
 
 Status: Announced, Open, Rolling, Paused, Closed. Fit: Strong, Good, Later, No.
