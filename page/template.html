@@ -293,7 +293,7 @@ function renderPrograms(t) {
   const nameI = 0, fitI = col(t, "fit"), stI = col(t, "status"), urlI = col(t, "official page");
   const rest = t.head.map((h, i) => i).filter(i => ![nameI, fitI, stI, urlI].includes(i));
   const rows = t.rows.filter(r => fitFilter === "All" || (r[fitI] || "").toLowerCase() === fitFilter.toLowerCase());
-  if (!rows.length) return `<p class="empty">No programs with fit ${esc(fitFilter)}.</p>`;
+  if (!rows.length) return `<p class="empty">${fitFilter === "All" ? "Nothing here yet." : `None with fit ${esc(fitFilter)}.`}</p>`;
   return rows.map(r => {
     const url = urlI >= 0 && /^https:\/\//.test(r[urlI]) ? r[urlI] : "";
     const name = url ? `<a href="${esc(url)}">${esc(r[nameI])}</a>` : esc(r[nameI]);

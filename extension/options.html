@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Funding tracker settings</title>
+<link rel="stylesheet" href="style.css">
+<style>
+body{max-width:620px;margin:0 auto;padding:32px 20px}
+h1{font-size:24px;margin:0 0 6px}
+ol{padding-left:20px;margin:0 0 20px}
+li{margin:0 0 6px}
+code{font-size:13px}
+</style>
+</head>
+<body>
+<h1>Funding tracker settings</h1>
+<p class="muted">Saves go to the Inbox section of TRACKER.md in GitHub. The twice-monthly scan checks each one and moves it into the right table.</p>
+
+<h2 class="label" style="font-size:14px;margin-top:24px">Create a GitHub token (once)</h2>
+<ol>
+  <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank">GitHub: new fine-grained token</a>.</li>
+  <li>Name it <code>Funding tracker extension</code>. Resource owner: <code>zstudios2025</code>. Expiration: 1 year.</li>
+  <li>Repository access: <b>Only select repositories</b>, then pick <code>zerrow-funding-watch</code>.</li>
+  <li>Permissions, Repository: <b>Contents: Read and write</b>. Nothing else.</li>
+  <li>Generate, copy, paste below.</li>
+</ol>
+
+<form id="form">
+  <div class="field"><label for="token">Token</label><input id="token" type="password" autocomplete="off" placeholder="github_pat_…"></div>
+  <div class="field"><label for="repo">Repository</label><input id="repo"></div>
+  <div class="field"><label for="branch">Branch</label><input id="branch"></div>
+  <button type="submit" id="save">Save and test</button>
+  <p class="status" id="status" role="status" aria-live="polite"></p>
+</form>
+<p class="muted">The token stays in this browser profile only and is sent to api.github.com, nowhere else.</p>
+
+<script type="module" src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Save to the funding tracker</title>
+<link rel="stylesheet" href="style.css">
+<style>
+body{width:380px;padding:14px 16px 16px}
+header{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 12px}
+.row{display:flex;gap:8px;align-items:center;justify-content:space-between}
+</style>
+</head>
+<body>
+<header>
+  <h1>Save to funding tracker</h1>
+  <a href="#" id="open-settings" class="muted">Settings</a>
+</header>
+
+<div id="setup" hidden>
+  <p>Connect the extension to GitHub once, then saving is one click.</p>
+  <button id="setup-btn">Open settings</button>
+</div>
+
+<form id="form" hidden>
+  <fieldset class="types" id="types" aria-label="What is it?"></fieldset>
+  <p class="notice" id="existing" hidden></p>
+  <div class="field"><label for="title">Title</label><input id="title" required></div>
+  <div class="field"><label for="url">Link</label><input id="url" type="url" required></div>
+  <div class="field"><label for="note">Your note</label><textarea id="note" rows="2" placeholder="Why it matters, who told you, what to check"></textarea></div>
+  <div class="field"><label for="excerpt">Excerpt</label><textarea id="excerpt" rows="3" placeholder="Highlight text on the page before opening this to capture it"></textarea></div>
+  <div class="row">
+    <span class="muted">Ctrl+Enter saves</span>
+    <button id="save" type="submit">Save to inbox</button>
+  </div>
+  <p class="status" id="status" role="status" aria-live="polite"></p>
+</form>
+
+<script type="module" src="popup.js"></script>
+</body>
+</html>
