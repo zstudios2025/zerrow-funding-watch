@@ -1,6 +1,6 @@
 # Zerrow funding watch
 
-As of 2026-12-01. Maintained by a twice-monthly scan (1st and 15th, 8am Edmonton). Ken owns "Act now"; the scan owns the tables and the change log.
+As of 2026-12-15. Maintained by a twice-monthly scan (1st and 15th, 8am Edmonton). Ken owns "Act now"; the scan owns the tables and the change log.
 
 ## Zerrow facts (fit is judged against these)
 
@@ -19,6 +19,7 @@ When a fact changes (revenue passes $1M, a funding round, a hire), recheck every
 - [ ] Tell Zerrow's SR&ED preparer MemberRun goes on the fiscal 2027 claim. It files with the tax return due 2027-09-30; last possible date 2028-09-30. The Alberta Innovation Employment Grant goes on the same return (AT1 Schedule 29).
 - [ ] Start a monthly note of MemberRun's hardest problems: what was unknown, what was tried, what was learned. CRA wants records made at the time; git history, CHANGELOG and engine notes back it up.
 - [ ] Book a call with an NRC IRAP advisor in Edmonton before hiring or contracting anyone. IRAP pays only for costs after approval, and a cost it pays comes off the SR&ED claim.
+- [ ] By 2027-02-28: apply to Amii's Spring 2027 ML Exploration (sponsored; may unlock Claude API and Google Cloud credits).
 - [ ] Ask Amii (Edmonton) about its PrairiesCan-funded program placing applied AI help with 25 more Prairie companies.
 - [ ] Read the Alberta Innovates Venture Development Grant guide (https://albertainnovates.ca/wp-content/uploads/2026/10/Venture_Development_Grant_Guide_Alberta_Innovates_Oct2026.pdf), decide Explore vs Bridge and Grow, and confirm what costs count. It needs a cap table, 3 years of statements and a forecast. Grant money paid on a cost reduces the SR&ED claim on that cost.
 - [ ] Apply to the Google for Startups Cloud Program, Start tier (no investors needed).
@@ -34,7 +35,7 @@ Status: Open, Rolling, Paused, Closed. Fit: Strong, Good, Later, No.
 | Alberta Innovation Employment Grant | 8% on base R&D, 20% on growth above prior average | Strong | Rolling | Same return as SR&ED | Claim on AT1 Schedule 29 | https://www.alberta.ca/innovation-employment-grant |
 | NRC IRAP, incl. AI Assist | Part of R&D salaries or contractors; recent AI Assist pilots $53K to $75K | Good | Rolling | Any time | Call an Edmonton advisor before any hire | https://nrc.canada.ca/en/support-technology-innovation/nrc-irap-support-smes-innovating-artificial-intelligence |
 | Alberta Innovates Venture Development Grant (replaced Digital Traction and five other programs) | Up to $150K; company adds at least 25% in cash. Alberta for-profit, under 250 staff and $50M revenue, commercializing a differentiated technology. Not for working capital or general sales | Strong | Rolling | Continuous intake | Read Appendix B of the guide (are salaries eligible?), then apply via SmartSimple | https://albertainnovates.ca/funding/venture-development-grant/ |
-| Amii programs | Sponsored AI programs ($3K value for ML Exploration); eligible participants may get up to $30K USD Claude API and $250K USD Google Cloud credits; applied AI help for Prairie SMEs (not on the page) | Good | Unconfirmed | Spring 2027 ML Exploration: starts 2027-03-29; page lists deadline 2026-02-28 (likely a typo) | Ask Amii if Spring 2027 is open. The page does not describe the SME program; ask about it | https://www.amii.ca/courses/ml-exploration |
+| Amii programs | Sponsored AI programs ($3K value for ML Exploration); eligible participants may get up to $30K USD Claude API and $250K USD Google Cloud credits; applied AI help for Prairie SMEs (not on the page) | Good | Open | Spring 2027 ML Exploration: apply by 2027-02-28, decision 2027-03-15, starts 2027-03-29 | Apply for Spring 2027 ML Exploration. The page does not describe the SME program; ask about it | https://www.amii.ca/courses/ml-exploration |
 | Regional AI Initiative (PrairiesCan) | Interest-free loan for 50% of costs; projects $250K to $5M | Later | Rolling | Open to 2030-12-31 | Revisit when a $250K project exists | https://www.canada.ca/en/prairies-economic-development/services/funding/regional-artificial-intelligence-initiative.html |
 | CanExport SMEs | Up to $50K, 50% of export marketing; now favours non-US markets | Later | Closed | Closed 2026-08-31 | Watch the next intake | https://www.tradecommissioner.gc.ca/en/our-solutions/funding-financing-international-business/canexport-smes.html |
 | AI Compute Access Fund | 50% to 80% of Canadian compute; projects $100K to $5M | No | Open | Health call: statement of interest due 2026-12-17, full application 2027-01-04 | Watch for a software call | https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund |
@@ -48,7 +49,7 @@ Credits, not cash, and only for services Zerrow already uses. Big tiers need equ
 | --- | --- | --- | --- | --- | --- |
 | Google for Startups Cloud Program | Start tier credits with no investors; AI tier up to $350K needs seed to Series A. Partner models not covered | Good | Open | Apply to the Start tier for MemberRun | https://cloud.google.com/startup |
 | Claude for Startups | Startup Stack offers worth up to $45K, applied AI sessions; up to $100K API credits via partner VCs. Direct Claude API only | Good | Closed | Current cohort full, no date for the next. Subscribe to the Claude Startup newsletter. Page does not say if bootstrapped founders qualify | https://claude.com/programs/startups |
-| Cloudflare for Startups | Tier 3: $10K credits, bootstrapped or self-funded, under $1M raised. Covers Workers, R2, Pages etc. Not AI Gateway or (from Dec 1) Workers AI. Valid one year. Consultancies and agencies excluded | Later | Open | Worth it only if Zerrow uses credit-covered services | https://www.cloudflare.com/forstartups/ |
+| Cloudflare for Startups | Tier 3: $10K credits, bootstrapped or self-funded, under $1M raised. Covers Workers, R2, Pages etc. Not AI Gateway or (from Dec 1) Workers AI. Valid one year. Page also requires funding in the last 12 months (check Zerrow qualifies). Consultancies and agencies excluded | Later | Open | Worth it only if Zerrow uses credit-covered services | https://www.cloudflare.com/forstartups/ |
 | ElevenLabs (Member Answering) | Grants Program: 33M characters (over 680 hours of Agents usage, valued over $5,500) for 12 months. Startups under 25 staff; the page says agencies, consulting firms and SMBs are ineligible; one application per company | Good | Open | Rolling, reply within a week. Check the SMB exclusion before applying | https://elevenlabs.io/startup-grants |
 | AWS Activate Founders | $1,000 to start, up to $5,000, self-funded | No | Open | Skip: nothing runs on AWS | https://aws.amazon.com/startups/credits |
 | Microsoft for Startups | Up to $5K on business verification, up to $150K as Azure use grows | No | Open | Skip: nothing runs on Azure | https://www.microsoft.com/en-us/startups |
@@ -73,6 +74,9 @@ Newest first.
 
 | Date | Program | Change |
 | --- | --- | --- |
+| 2026-12-15 | All | NRC IRAP (403) and Google for Startups (truncated) still unreadable, rows unchanged. No new programs found that pass the fit rule (IRAP's new Defence Industry Assist stream is defence only). Date within 21 days: AI Compute Access Fund statement of interest 2026-12-17 (health call, fit No). |
+| 2026-12-15 | Cloudflare for Startups | Official page also requires funding in the last 12 months (up to Series B). Added a check note. |
+| 2026-12-15 | Amii | Official page confirms Spring 2027 ML Exploration deadline 2027-02-28 (not a typo), decision 2027-03-15, start 2027-03-29. Status set to Open. Act now item added. |
 | 2026-12-01 | All | No changes. Re-checked official pages: all rows match. NRC IRAP (403) and Google for Startups (truncated) still unreadable, rows unchanged. No new programs found that pass the fit rule. |
 | 2026-12-01 | AI Compute Access Fund | Official page: Health call, statement of interest due 2026-12-17, full application 2027-01-04. Fit stays No (health only). |
 | 2026-12-01 | ElevenLabs | New row content: Grants Program confirmed on the official page, 33M characters for 12 months, rolling. Fit set to Good; SMB exclusion to check. |
