@@ -73,7 +73,9 @@ Alberta: Alberta Innovates funding; alberta.ca supports for technology businesse
 
 Edmonton region and city: Edmonton Unlimited; Edmonton Global; City of Edmonton business programs and grants.
 
-Companies: Google for Startups, Claude for Startups, Cloudflare, ElevenLabs, AWS, Microsoft, Stripe, Supabase, Resend, plus a search for new startup credit programs for SaaS or AI companies.
+Startup and investment news: Alberta Enterprise Corporation (AEC); Startup Alberta; the Venture Capital Association of Alberta (VCAA); CVCA (Canada's Venture Capital and Private Equity Association). Watch their news and announcements for programs, calls and funds open to Alberta or Canadian software startups. A program that passes the fit rule gets a row; news of a fund or investor gets a change log row only (rule 8 still applies).
+
+Companies: Google for Startups, Google Canada news and its divisions' programs for Canadian companies (Google Cloud, Google.org), Claude for Startups, Cloudflare, ElevenLabs, AWS, Microsoft, Stripe, Supabase, Resend, plus a search for new startup credit programs for SaaS or AI companies.
 
 Rules:
 
