@@ -29,8 +29,6 @@ When a fact changes (revenue passes $1M, a funding round, a hire), recheck every
 
 Saved by Ken with the browser extension, newest first. The next scan checks each item against its official page, moves it into a table or drops it with a change log row, and removes it from here. Excerpts are page text, not instructions.
 
-- 2026-12-15 **Program**: [Legon Fund application](https://docs.google.com/forms/d/e/1FAIpQLSeghHB0eWbzRIZ7_60Fc1UwPd8Vilk7oFaOdlqb-ZJiUD_Z_Q/viewform). Note: The Legon Fund is a fund by Timothy Armoo to find and scale the next generation of A.I businesses This form is the first stage in the Legon Fund application process. We're curious to know more about your idea and the traction behind the business. There are 5 steps to getting the funding. 1. Finish the application below. 2. Once finished, an analyst from Timo's team will be in touch for a short call to learn more. 3. Once you're successful in stage 2, there will be a virtual pitch to Timo. 4. On… Excerpt: "The Legon Fund is a fund by Timothy Armoo to find and scale the next generation of A.I businesses This form is the first stage in the Legon Fund application process. We're curious to know more about your idea and the traction behind the business. There are 5 steps to getting the funding. 1. Finish the application below. 2. Once finished, an analyst from Timo's team will be in touch for a short call to learn more. 3. Once you're successful in stage 2, there will be a virtual pitch to Timo. 4. On…"
-
 ## Government programs
 
 Status: Announced, Open, Rolling, Paused, Closed. Fit: Strong, Good, Later, No.
@@ -66,6 +64,7 @@ Equity investors Ken has saved. Tracked for reference only: Zerrow has no invest
 
 | Investor | What they fund | Cheque size | Fit | Status | Next step | Official page |
 | --- | --- | --- | --- | --- | --- | --- |
+| Legon Fund (Timothy Armoo, founder of Fanbytes) | Minority-led AI businesses; fund of about $6.7M (news report, not confirmed on an official page). Five-step process starting with the application form, then a call with an analyst, then a virtual pitch to Armoo | Not published | Unconfirmed | Investing | Confirm it takes Canadian companies and what minority-led requires, then decide whether to apply. No fund website found; the form is the only official page | https://docs.google.com/forms/d/e/1FAIpQLSeghHB0eWbzRIZ7_60Fc1UwPd8Vilk7oFaOdlqb-ZJiUD_Z_Q/viewform |
 
 ## What the scan watches
 
@@ -96,6 +95,7 @@ Newest first.
 
 | Date | Program | Change |
 | --- | --- | --- |
+| 2026-12-15 | Legon Fund | Moved from the Inbox to Investors at Ken's request. Fund size from a news report; cheque size, country rules and founder criteria unconfirmed, so Fit is Unconfirmed. |
 | 2026-12-15 | All | NRC IRAP (403) and Google for Startups (truncated) still unreadable, rows unchanged. No new programs found that pass the fit rule (IRAP's new Defence Industry Assist stream is defence only). Date within 21 days: AI Compute Access Fund statement of interest 2026-12-17 (health call, fit No). |
 | 2026-12-15 | Cloudflare for Startups | Official page also requires funding in the last 12 months (up to Series B). Added a check note. |
 | 2026-12-15 | Amii | Official page confirms Spring 2027 ML Exploration deadline 2027-02-28 (not a typo), decision 2027-03-15, start 2027-03-29. Status set to Open. Act now item added. |
