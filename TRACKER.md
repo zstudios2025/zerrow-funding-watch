@@ -27,7 +27,7 @@ When a fact changes (revenue passes $1M, a funding round, a hire), recheck every
 
 ## Government programs
 
-Status: Open, Rolling, Paused, Closed. Fit: Strong, Good, Later, No.
+Status: Announced, Open, Rolling, Paused, Closed. Fit: Strong, Good, Later, No.
 
 | Program | What it pays | Fit | Status | Next date | Next step | Official page |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -56,7 +56,11 @@ Credits, not cash, and only for services Zerrow already uses. Big tiers need equ
 
 ## What the scan watches
 
-Government: ISED news and the AI Compute Access Fund; NRC IRAP and AI Assist; PrairiesCan funding and news; Alberta Innovates funding; alberta.ca supports for technology businesses; Amii programs; Edmonton Unlimited; CanExport; BDC; CRA SR&ED news; the open.canada.ca grants search for software and AI recipients in Alberta.
+Federal: ISED news and the AI Compute Access Fund; NRC IRAP, AI Assist and the IRAP Youth Employment Program; PrairiesCan (formerly Western Economic Diversification) funding and news; the Innovation Canada Business Benefits Finder; Innovative Solutions Canada; Mitacs; the Global Innovation Clusters (Scale AI, DIGITAL); ESDC wage subsidies (Student Work Placement Program, Canada Summer Jobs); CanExport; BDC; EDC; CRA SR&ED news; the federal budget and Department of Finance announcements; the open.canada.ca grants search for software and AI recipients in Alberta.
+
+Alberta: Alberta Innovates funding; alberta.ca supports for technology businesses; the Canada-Alberta Job Grant; Business Link Alberta; Amii programs.
+
+Edmonton region and city: Edmonton Unlimited; Edmonton Global; City of Edmonton business programs and grants.
 
 Companies: Google for Startups, Claude for Startups, Cloudflare, ElevenLabs, AWS, Microsoft, Stripe, Supabase, Resend, plus a search for new startup credit programs for SaaS or AI companies.
 
@@ -67,6 +71,7 @@ Rules:
 3. A new row needs a plausible fit: Canadian or Alberta, software or AI, under 500 staff, or credits for a service Zerrow already pays for.
 4. Alert Ken only when a row changed or a date is within 21 days: one notification, most urgent first.
 5. Never tick or remove an "Act now" item; adding one is fine.
+6. A program announced on an official government page but not yet taking applications gets a row with Status "Announced" and the expected opening date, if the fit rule passes.
 
 ## Change log
 
