@@ -69,6 +69,10 @@ Newest first.
 
 | Date | RFP | Change |
 | --- | --- | --- |
+| 2026-12-22 | New RFPs | None added. find_candidates.py ran: nothing fit (AI and web notices from federal buyers, such as DND CMC Digital Experience W4938-26-314S, are RFPs against a supply arrangement Zerrow lacks, so Fit No). Only the CanadaBuys 'website' keyword search could be read; the other 14 were blocked by 403. All seven WebSearch queries found nothing open and fitting. |
+| 2026-12-22 | University website rebuild on Drupal | Still not found (Bonfire university search found nothing). Stays Open until 2027-01-05. |
+| 2026-12-22 | Kelowna recreation management software | To check: not rechecked, CanadaBuys returned 403. https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/bc236003 |
+| 2026-12-22 | All other Open rows | Rechecked on CanadaBuys: BCFSA, WorkSafeBC, Prince Rupert, Prince George, Smithers, ISED, VIU and PGT are still Open with unchanged closing dates and no new amendments. |
 | 2026-12-22 | University website rebuild on Drupal | Moved back to Open (Claude, with Ken): 'Not found' rows now stay Open until their closing date passes. Scan rules also now pace CanadaBuys fetches after the 403 block. |
 | 2026-12-22 | University website rebuild on Drupal | Not found again after a second search (CanadaBuys unreachable for most of the scan, WebSearch found nothing). Moved to Closed as Never found. |
 | 2026-12-22 | WorkSafeBC UX and service design supplier list | CanadaBuys shows an amendment on December 9; closing unchanged. Noted in Scope. |
