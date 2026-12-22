@@ -22,6 +22,11 @@ As of 2026-12-22. Maintained by a weekly scan (Mondays, 8am Edmonton). Ken owns 
 
 Paste a newsletter blurb or a link as one line. The scan traces each item to its official notice, adds a row or logs why not, and removes it from here.
 
+- Found by Claude in a CanadaBuys search on 2026-12-21, not yet judged: International Investment Attraction Media Relations Campaign, Strategy Development (BC Ministry of Jobs and Economic Growth), closes 2027-01-15: https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/bcrfp27jeg64
+- Found by Claude on 2026-12-21: 26-044 Behaviour Change and Social Marketing Campaign for Solid Waste (Regional District of Nanaimo), closes 2027-01-08: https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/bcrdn26-044
+- Found by Claude on 2026-12-21: Consultant, Marketing, Environmental Intelligence Hub (University of Regina), closes 2027-01-13: https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/sk-ur95153-05-26
+- Found by Claude on 2026-12-21: EDC AI Services (Export Development Canada, MERX), closes 2027-02-12: https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/mx-243100991634
+
 ## Open RFPs
 
 | RFP | Issuer | Fit | Status | Closes | Budget | Scope | Why this fit | Bid portal | Official page |
@@ -44,10 +49,10 @@ Paste a newsletter blurb or a link as one line. The scan traces each item to its
 
 ## What the scan watches
 
-CanadaBuys blocks fast visitors: after a burst of requests it answers 403 to everything for a while. Fetch its pages one at a time, never in parallel, with `sleep 15` between fetches. On a 403, wait 2 minutes and retry once; if it still fails, work through the other sources and come back to CanadaBuys at the end.
+CanadaBuys blocks fast or cloud visitors: it answers 403 to everything for a few minutes. Open its pages one at a time, never in parallel, with `sleep 20` between them. On a 403, wait 2 minutes and retry, up to three times; then move on and log what was missed.
 
-1. CanadaBuys open data, through the script: `python3 rfp/find_candidates.py`. It covers federal and MERX notices and prints loose candidates; most are noise.
-2. CanadaBuys keyword searches with WebFetch. These include the BC Bid, municipal and university notices that the open data leaves out. Use `https://canadabuys.canada.ca/en/tender-opportunities?words=<term>` for each of: website, web design, Drupal, WordPress, user experience, service design, digital strategy, marketing, advertising, campaign, branding, video production, artificial intelligence, membership, association management.
+1. The candidate script: `python3 rfp/find_candidates.py`. It reads the CanadaBuys open data (federal and MERX notices) and runs one CanadaBuys keyword search of open notices, newest first, which includes BC Bid, municipal and other provincial copies. It retries 403s itself and can take up to 30 minutes: start it in the background with `python3 -u rfp/find_candidates.py > /tmp/candidates.txt 2>&1` and do the rechecks meanwhile. If it prints a warning or a failed search page, log that in the change log. Both lists are loose; most rows are noise.
+2. Open the CanadaBuys notice page only for candidates that could be Strong, Good or Maybe.
 3. WebSearch for Alberta and other portals that CanadaBuys misses, for example: "Alberta Purchasing Connection website RFP", "City of Edmonton RFP marketing", "Calgary RFP website redesign", "Bonfire university website RFP Canada", "RFP association management software Canada", "regulator RFP website Canada", "RFP AI strategy Canada public sector".
 
 Rules:
